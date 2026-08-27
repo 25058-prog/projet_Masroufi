@@ -1,0 +1,206 @@
+{
+  "common": {
+    "appName": "Masroufi",
+    "slogan": "Control your money, plan your future",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "confirm": "Confirm",
+    "loading": "Loading...",
+    "retry": "Retry",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "seeAll": "See all",
+    "amount": "Amount",
+    "name": "Name",
+    "description": "Description",
+    "date": "Date",
+    "category": "Category",
+    "wallet": "Wallet",
+    "optional": "Optional",
+    "success": "Success",
+    "error": "Something went wrong",
+    "requiredField": "This field is required",
+    "comingSoon": "Coming soon",
+    "applyingLanguage": "Applying language..."
+  },
+  "nav": {
+    "home": "Home",
+    "transactions": "Expenses",
+    "add": "Add",
+    "savings": "Savings",
+    "profile": "Profile"
+  },
+  "onboarding": {
+    "chooseLanguage": "Choose your language",
+    "welcomeTitle": "Welcome to Masroufi",
+    "welcomeSubtitle": "Manage your money, your family's budget and your business, all in one place.",
+    "getStarted": "Get started"
+  },
+  "auth": {
+    "login": "Log in",
+    "register": "Create account",
+    "logout": "Log out",
+    "fullName": "Full name",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "phone": "Phone (optional)",
+    "emailOrPhone": "Email or phone",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm password",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account?",
+    "haveAccount": "Already have an account?",
+    "signUp": "Sign up",
+    "signIn": "Sign in",
+    "invalidCredentials": "Invalid email or password",
+    "emailInUse": "An account with this email already exists",
+    "passwordTooShort": "Password must be at least 8 characters",
+    "continueButton": "Continue",
+    "createPasswordTitle": "Create your 4-digit password",
+    "confirmPasswordTitle": "Re-enter your password to confirm",
+    "enterPasswordTitle": "Enter your password",
+    "passwordMismatch": "Passwords don't match, try again",
+    "noRepeatDigits": "Digits can't repeat"
+  },
+  "dashboard": {
+    "greeting": "Hello",
+    "totalBalance": "Total balance",
+    "incomeThisMonth": "Income this month",
+    "expenseThisMonth": "Expenses this month",
+    "savingsThisMonth": "Savings",
+    "recentTransactions": "Recent transactions",
+    "budgetRemaining": "Budget remaining",
+    "savingsGoals": "Savings goals",
+    "addTransaction": "+ Add transaction",
+    "noTransactions": "No transactions yet"
+  },
+  "quickAction": {
+    "title": "Add transaction",
+    "addIncome": "Add income",
+    "addExpense": "Add expense",
+    "transfer": "Transfer",
+    "debt": "Debt"
+  },
+  "transactions": {
+    "title": "Expenses",
+    "addIncome": "Add income",
+    "addExpense": "Add expense",
+    "editTransaction": "Edit transaction",
+    "history": "History",
+    "details": "Transaction details",
+    "location": "Location",
+    "receipt": "Receipt",
+    "confirmDelete": "Delete this transaction?",
+    "type": {
+      "income": "Income",
+      "expense": "Expense",
+      "transfer": "Transfer"
+    }
+  },
+  "categories": {
+    "food": "Food",
+    "transport": "Transport",
+    "housing": "Housing",
+    "shopping": "Shopping",
+    "education": "Education",
+    "health": "Health",
+    "bills": "Bills",
+    "entertainment": "Entertainment",
+    "clothing": "Clothing",
+    "travel": "Travel",
+    "maintenance": "Maintenance",
+    "other_expense": "Other",
+    "salary": "Salary",
+    "business": "Business",
+    "freelance": "Freelance",
+    "gift": "Gift",
+    "investment": "Investment",
+    "other_income": "Other"
+  },
+  "wallets": {
+    "title": "Wallets",
+    "addWallet": "Add wallet",
+    "balance": "Balance",
+    "transfer": "Transfer between wallets",
+    "from": "From",
+    "to": "To",
+    "type": {
+      "cash": "Cash",
+      "bank": "Bank",
+      "mobile_money": "Mobile money",
+      "card": "Card"
+    }
+  },
+  "budgets": {
+    "title": "Budgets",
+    "addBudget": "Add budget",
+    "spentOf": "{{spent}} / {{limit}}",
+    "nearLimit": "You are close to your {{category}} budget limit",
+    "overLimit": "You have exceeded your {{category}} budget"
+  },
+  "savings": {
+    "title": "Savings goals",
+    "addGoal": "Add goal",
+    "contribute": "Add funds",
+    "targetDate": "Target date",
+    "progress": "{{percent}}% complete"
+  },
+  "debts": {
+    "title": "Debts",
+    "owedToMe": "Owed to me",
+    "iOwe": "I owe",
+    "addDebt": "Add debt",
+    "person": "Person",
+    "dueDate": "Due date",
+    "recordPayment": "Record payment",
+    "status": {
+      "pending": "Pending",
+      "partially_paid": "Partially paid",
+      "paid": "Paid"
+    }
+  },
+  "statistics": {
+    "title": "Statistics",
+    "byCategory": "By category",
+    "evolution": "Monthly evolution",
+    "comparison": "Comparison",
+    "period": {
+      "week": "Week",
+      "month": "Month",
+      "quarter": "3 months",
+      "year": "Year"
+    }
+  },
+  "profile": {
+    "title": "Profile",
+    "settings": "Settings",
+    "language": "Language",
+    "currency": "Currency",
+    "theme": "Appearance",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "themeSystem": "System",
+    "privateMode": "Private mode",
+    "security": "Security",
+    "deleteAccount": "Delete account",
+    "deleteAccountConfirm": "This will permanently delete your account and all your data. Continue?"
+  },
+  "security": {
+    "pinLock": "PIN lock",
+    "enablePin": "Enable PIN lock",
+    "changePin": "Change PIN",
+    "disablePin": "Disable PIN lock",
+    "disablePinConfirm": "Turn off the PIN lock for this app?",
+    "createPin": "Create a 4-digit PIN",
+    "confirmPin": "Re-enter the PIN to confirm",
+    "enterPin": "Enter your PIN",
+    "unlockSubtitle": "Enter your PIN to continue",
+    "pinMismatch": "PINs don't match, try again",
+    "incorrectPin": "Incorrect PIN",
+    "pinSetSuccess": "PIN lock enabled"
+  }
+}

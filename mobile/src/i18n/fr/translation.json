@@ -1,0 +1,206 @@
+{
+  "common": {
+    "appName": "Masroufi",
+    "slogan": "Contrôlez votre argent, planifiez votre avenir",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "confirm": "Confirmer",
+    "loading": "Chargement...",
+    "retry": "Réessayer",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "sort": "Trier",
+    "seeAll": "Tout voir",
+    "amount": "Montant",
+    "name": "Nom",
+    "description": "Description",
+    "date": "Date",
+    "category": "Catégorie",
+    "wallet": "Portefeuille",
+    "optional": "Facultatif",
+    "success": "Succès",
+    "error": "Une erreur est survenue",
+    "requiredField": "Ce champ est requis",
+    "comingSoon": "Bientôt disponible",
+    "applyingLanguage": "Application de la langue..."
+  },
+  "nav": {
+    "home": "Accueil",
+    "transactions": "Dépenses",
+    "add": "Ajouter",
+    "savings": "Épargne",
+    "profile": "Profil"
+  },
+  "onboarding": {
+    "chooseLanguage": "Choisissez votre langue",
+    "welcomeTitle": "Bienvenue sur Masroufi",
+    "welcomeSubtitle": "Gérez votre argent, le budget familial et votre activité, le tout au même endroit.",
+    "getStarted": "Commencer"
+  },
+  "auth": {
+    "login": "Connexion",
+    "register": "Créer un compte",
+    "logout": "Déconnexion",
+    "fullName": "Nom complet",
+    "firstName": "Prénom",
+    "lastName": "Nom",
+    "phone": "Téléphone (facultatif)",
+    "emailOrPhone": "E-mail ou téléphone",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "confirmPassword": "Confirmer le mot de passe",
+    "forgotPassword": "Mot de passe oublié ?",
+    "noAccount": "Vous n'avez pas de compte ?",
+    "haveAccount": "Vous avez déjà un compte ?",
+    "signUp": "S'inscrire",
+    "signIn": "Se connecter",
+    "invalidCredentials": "E-mail ou mot de passe invalide",
+    "emailInUse": "Un compte existe déjà avec cet e-mail",
+    "passwordTooShort": "Le mot de passe doit contenir au moins 8 caractères",
+    "continueButton": "Continuer",
+    "createPasswordTitle": "Créez votre mot de passe à 4 chiffres",
+    "confirmPasswordTitle": "Ressaisissez votre mot de passe pour confirmer",
+    "enterPasswordTitle": "Entrez votre mot de passe",
+    "passwordMismatch": "Les mots de passe ne correspondent pas, réessayez",
+    "noRepeatDigits": "Les chiffres ne peuvent pas se répéter"
+  },
+  "dashboard": {
+    "greeting": "Bonjour",
+    "totalBalance": "Solde total",
+    "incomeThisMonth": "Revenus ce mois-ci",
+    "expenseThisMonth": "Dépenses ce mois-ci",
+    "savingsThisMonth": "Épargne",
+    "recentTransactions": "Transactions récentes",
+    "budgetRemaining": "Budget restant",
+    "savingsGoals": "Objectifs d'épargne",
+    "addTransaction": "+ Ajouter une opération",
+    "noTransactions": "Aucune transaction pour l'instant"
+  },
+  "quickAction": {
+    "title": "Ajouter une opération",
+    "addIncome": "Ajouter un revenu",
+    "addExpense": "Ajouter une dépense",
+    "transfer": "Transfert",
+    "debt": "Dette"
+  },
+  "transactions": {
+    "title": "Dépenses",
+    "addIncome": "Ajouter un revenu",
+    "addExpense": "Ajouter une dépense",
+    "editTransaction": "Modifier la transaction",
+    "history": "Historique",
+    "details": "Détails de la transaction",
+    "location": "Lieu",
+    "receipt": "Reçu",
+    "confirmDelete": "Supprimer cette transaction ?",
+    "type": {
+      "income": "Revenu",
+      "expense": "Dépense",
+      "transfer": "Transfert"
+    }
+  },
+  "categories": {
+    "food": "Alimentation",
+    "transport": "Transport",
+    "housing": "Logement",
+    "shopping": "Shopping",
+    "education": "Éducation",
+    "health": "Santé",
+    "bills": "Factures",
+    "entertainment": "Loisirs",
+    "clothing": "Vêtements",
+    "travel": "Voyage",
+    "maintenance": "Entretien",
+    "other_expense": "Autre",
+    "salary": "Salaire",
+    "business": "Commerce",
+    "freelance": "Travail indépendant",
+    "gift": "Cadeau",
+    "investment": "Investissement",
+    "other_income": "Autre"
+  },
+  "wallets": {
+    "title": "Portefeuilles",
+    "addWallet": "Ajouter un portefeuille",
+    "balance": "Solde",
+    "transfer": "Transfert entre portefeuilles",
+    "from": "De",
+    "to": "Vers",
+    "type": {
+      "cash": "Espèces",
+      "bank": "Banque",
+      "mobile_money": "Portefeuille électronique",
+      "card": "Carte"
+    }
+  },
+  "budgets": {
+    "title": "Budgets",
+    "addBudget": "Ajouter un budget",
+    "spentOf": "{{spent}} / {{limit}}",
+    "nearLimit": "Vous approchez de la limite du budget {{category}}",
+    "overLimit": "Vous avez dépassé le budget {{category}}"
+  },
+  "savings": {
+    "title": "Objectifs d'épargne",
+    "addGoal": "Ajouter un objectif",
+    "contribute": "Ajouter des fonds",
+    "targetDate": "Date cible",
+    "progress": "{{percent}}% atteint"
+  },
+  "debts": {
+    "title": "Dettes",
+    "owedToMe": "On me doit",
+    "iOwe": "Je dois",
+    "addDebt": "Ajouter une dette",
+    "person": "Personne",
+    "dueDate": "Échéance",
+    "recordPayment": "Enregistrer un paiement",
+    "status": {
+      "pending": "En attente",
+      "partially_paid": "Partiellement payée",
+      "paid": "Payée"
+    }
+  },
+  "statistics": {
+    "title": "Statistiques",
+    "byCategory": "Par catégorie",
+    "evolution": "Évolution mensuelle",
+    "comparison": "Comparaison",
+    "period": {
+      "week": "Semaine",
+      "month": "Mois",
+      "quarter": "3 mois",
+      "year": "Année"
+    }
+  },
+  "profile": {
+    "title": "Profil",
+    "settings": "Paramètres",
+    "language": "Langue",
+    "currency": "Devise",
+    "theme": "Apparence",
+    "themeLight": "Clair",
+    "themeDark": "Sombre",
+    "themeSystem": "Système",
+    "privateMode": "Mode privé",
+    "security": "Sécurité",
+    "deleteAccount": "Supprimer le compte",
+    "deleteAccountConfirm": "Cette action supprimera définitivement votre compte et toutes vos données. Continuer ?"
+  },
+  "security": {
+    "pinLock": "Verrouillage par code PIN",
+    "enablePin": "Activer le code PIN",
+    "changePin": "Changer le code PIN",
+    "disablePin": "Désactiver le code PIN",
+    "disablePinConfirm": "Désactiver le verrouillage par code PIN pour cette application ?",
+    "createPin": "Créez un code à 4 chiffres",
+    "confirmPin": "Ressaisissez le code pour confirmer",
+    "enterPin": "Entrez votre code PIN",
+    "unlockSubtitle": "Entrez votre code PIN pour continuer",
+    "pinMismatch": "Les codes ne correspondent pas, réessayez",
+    "incorrectPin": "Code PIN incorrect",
+    "pinSetSuccess": "Verrouillage par code PIN activé"
+  }
+}

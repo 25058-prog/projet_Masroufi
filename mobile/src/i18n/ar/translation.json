@@ -1,0 +1,206 @@
+{
+  "common": {
+    "appName": "مصروفي",
+    "slogan": "تحكم في مالك، خطط لمستقبلك",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "confirm": "تأكيد",
+    "loading": "جاري التحميل...",
+    "retry": "إعادة المحاولة",
+    "search": "بحث",
+    "filter": "تصفية",
+    "sort": "ترتيب",
+    "seeAll": "عرض الكل",
+    "amount": "المبلغ",
+    "name": "الاسم",
+    "description": "الوصف",
+    "date": "التاريخ",
+    "category": "الفئة",
+    "wallet": "المحفظة",
+    "optional": "اختياري",
+    "success": "تم بنجاح",
+    "error": "حدث خطأ ما",
+    "requiredField": "هذا الحقل مطلوب",
+    "comingSoon": "قريباً",
+    "applyingLanguage": "جاري تطبيق اللغة..."
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "transactions": "المصاريف",
+    "add": "إضافة",
+    "savings": "الادخار",
+    "profile": "حسابي"
+  },
+  "onboarding": {
+    "chooseLanguage": "اختر لغتك",
+    "welcomeTitle": "مرحباً بك في مصروفي",
+    "welcomeSubtitle": "أدر أموالك، ميزانية عائلتك، ونشاطك التجاري في مكان واحد.",
+    "getStarted": "ابدأ الآن"
+  },
+  "auth": {
+    "login": "تسجيل الدخول",
+    "register": "إنشاء حساب",
+    "logout": "تسجيل الخروج",
+    "fullName": "الاسم الكامل",
+    "firstName": "الاسم",
+    "lastName": "اللقب",
+    "phone": "الهاتف (اختياري)",
+    "emailOrPhone": "البريد الإلكتروني أو الهاتف",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "confirmPassword": "تأكيد كلمة المرور",
+    "forgotPassword": "نسيت كلمة المرور؟",
+    "noAccount": "ليس لديك حساب؟",
+    "haveAccount": "لديك حساب بالفعل؟",
+    "signUp": "إنشاء حساب",
+    "signIn": "دخول",
+    "invalidCredentials": "البريد الإلكتروني أو كلمة المرور غير صحيحة",
+    "emailInUse": "يوجد حساب مسجل بهذا البريد الإلكتروني بالفعل",
+    "passwordTooShort": "يجب أن تتكون كلمة المرور من 8 أحرف على الأقل",
+    "continueButton": "متابعة",
+    "createPasswordTitle": "أنشئ كلمة مرورك المكوّنة من 4 أرقام",
+    "confirmPasswordTitle": "أعد إدخال كلمة المرور للتأكيد",
+    "enterPasswordTitle": "أدخل كلمة المرور",
+    "passwordMismatch": "كلمتا المرور غير متطابقتين، حاول مرة أخرى",
+    "noRepeatDigits": "لا يمكن تكرار الرقم"
+  },
+  "dashboard": {
+    "greeting": "مرحباً",
+    "totalBalance": "الرصيد الإجمالي",
+    "incomeThisMonth": "الدخل هذا الشهر",
+    "expenseThisMonth": "المصاريف هذا الشهر",
+    "savingsThisMonth": "الادخار",
+    "recentTransactions": "آخر العمليات",
+    "budgetRemaining": "الميزانية المتبقية",
+    "savingsGoals": "أهداف الادخار",
+    "addTransaction": "+ إضافة عملية",
+    "noTransactions": "لا توجد عمليات بعد"
+  },
+  "quickAction": {
+    "title": "إضافة عملية",
+    "addIncome": "إضافة دخل",
+    "addExpense": "إضافة مصروف",
+    "transfer": "تحويل",
+    "debt": "دين"
+  },
+  "transactions": {
+    "title": "المصاريف",
+    "addIncome": "إضافة دخل",
+    "addExpense": "إضافة مصروف",
+    "editTransaction": "تعديل العملية",
+    "history": "السجل",
+    "details": "تفاصيل العملية",
+    "location": "الموقع",
+    "receipt": "الإيصال",
+    "confirmDelete": "هل تريد حذف هذه العملية؟",
+    "type": {
+      "income": "دخل",
+      "expense": "مصروف",
+      "transfer": "تحويل"
+    }
+  },
+  "categories": {
+    "food": "الطعام",
+    "transport": "النقل",
+    "housing": "المنزل",
+    "shopping": "التسوق",
+    "education": "التعليم",
+    "health": "الصحة",
+    "bills": "الفواتير",
+    "entertainment": "الترفيه",
+    "clothing": "الملابس",
+    "travel": "السفر",
+    "maintenance": "الصيانة",
+    "other_expense": "أخرى",
+    "salary": "الراتب",
+    "business": "التجارة",
+    "freelance": "العمل الحر",
+    "gift": "هدية",
+    "investment": "استثمار",
+    "other_income": "أخرى"
+  },
+  "wallets": {
+    "title": "المحافظ",
+    "addWallet": "إضافة محفظة",
+    "balance": "الرصيد",
+    "transfer": "تحويل بين المحافظ",
+    "from": "من",
+    "to": "إلى",
+    "type": {
+      "cash": "نقداً",
+      "bank": "البنك",
+      "mobile_money": "محفظة إلكترونية",
+      "card": "بطاقة"
+    }
+  },
+  "budgets": {
+    "title": "الميزانيات",
+    "addBudget": "إضافة ميزانية",
+    "spentOf": "{{spent}} / {{limit}}",
+    "nearLimit": "أنت تقترب من حد ميزانية {{category}}",
+    "overLimit": "لقد تجاوزت ميزانية {{category}}"
+  },
+  "savings": {
+    "title": "أهداف الادخار",
+    "addGoal": "إضافة هدف",
+    "contribute": "إضافة مبلغ",
+    "targetDate": "التاريخ المستهدف",
+    "progress": "اكتمل {{percent}}%"
+  },
+  "debts": {
+    "title": "الديون",
+    "owedToMe": "لي",
+    "iOwe": "عليّ",
+    "addDebt": "إضافة دين",
+    "person": "الشخص",
+    "dueDate": "تاريخ الاستحقاق",
+    "recordPayment": "تسجيل دفعة",
+    "status": {
+      "pending": "قيد الانتظار",
+      "partially_paid": "مدفوع جزئياً",
+      "paid": "مدفوع"
+    }
+  },
+  "statistics": {
+    "title": "الإحصائيات",
+    "byCategory": "حسب الفئة",
+    "evolution": "التطور الشهري",
+    "comparison": "المقارنة",
+    "period": {
+      "week": "أسبوع",
+      "month": "شهر",
+      "quarter": "3 أشهر",
+      "year": "سنة"
+    }
+  },
+  "profile": {
+    "title": "حسابي",
+    "settings": "الإعدادات",
+    "language": "اللغة",
+    "currency": "العملة",
+    "theme": "المظهر",
+    "themeLight": "فاتح",
+    "themeDark": "داكن",
+    "themeSystem": "النظام",
+    "privateMode": "الوضع الخاص",
+    "security": "الأمان",
+    "deleteAccount": "حذف الحساب",
+    "deleteAccountConfirm": "سيؤدي هذا إلى حذف حسابك وجميع بياناتك نهائياً. هل تريد المتابعة؟"
+  },
+  "security": {
+    "pinLock": "قفل بالرمز السري",
+    "enablePin": "تفعيل الرمز السري",
+    "changePin": "تغيير الرمز السري",
+    "disablePin": "إيقاف الرمز السري",
+    "disablePinConfirm": "هل تريد إيقاف قفل الرمز السري لهذا التطبيق؟",
+    "createPin": "أنشئ رمزاً من 4 أرقام",
+    "confirmPin": "أعد إدخال الرمز للتأكيد",
+    "enterPin": "أدخل رمزك السري",
+    "unlockSubtitle": "أدخل رمزك السري للمتابعة",
+    "pinMismatch": "الرمزان غير متطابقين، حاول مرة أخرى",
+    "incorrectPin": "رمز غير صحيح",
+    "pinSetSuccess": "تم تفعيل القفل بالرمز السري"
+  }
+}

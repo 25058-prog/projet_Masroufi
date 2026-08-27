@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "مصروفي - Masroufi",
+    "slug": "masroufi",
+    "scheme": "masroufi",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./src/assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./src/assets/splash-icon.png",
+      "imageWidth": 220,
+      "resizeMode": "contain",
+      "backgroundColor": "#F8FAFC"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./src/assets/splash-icon.png",
+          "imageWidth": 220,
+          "resizeMode": "contain",
+          "backgroundColor": "#F8FAFC",
+          "dark": {
+            "image": "./src/assets/splash-icon.png",
+            "backgroundColor": "#0F172A"
+          }
+        }
+      ]
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "mr.masroufi.app"
+    },
+    "android": {
+      "package": "mr.masroufi.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/adaptive-icon.png",
+        "backgroundColor": "#16A34A"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./src/assets/favicon.png"
+    },
+    "extra": {
+      "apiUrl": "http://192.168.100.120:3000/api/v1"
+    }
+  }
+}
