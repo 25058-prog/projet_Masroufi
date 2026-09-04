@@ -38,6 +38,9 @@ export interface Transaction {
   currency: Currency;
   description: string | null;
   location: string | null;
+  counterpartyName: string | null;
+  counterpartyPhone: string | null;
+  sourceApp: string | null;
   occurredAt: string;
 }
 

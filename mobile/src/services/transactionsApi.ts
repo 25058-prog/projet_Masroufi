@@ -27,6 +27,9 @@ export const transactionsApi = {
     amount: number;
     description?: string;
     location?: string;
+    counterpartyName?: string;
+    counterpartyPhone?: string;
+    sourceApp?: string;
     occurredAt?: string;
   }) => apiClient.post<Transaction>('/transactions', data).then((r) => r.data),
 

@@ -13,7 +13,9 @@
       "resizeMode": "contain",
       "backgroundColor": "#F8FAFC"
     },
-    "assetBundlePatterns": ["**/*"],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
     "plugins": [
       [
         "expo-splash-screen",
@@ -27,7 +29,8 @@
             "backgroundColor": "#0F172A"
           }
         }
-      ]
+      ],
+      "./plugins/withAllowBackupFix.js"
     ],
     "ios": {
       "supportsTablet": true,
@@ -45,7 +48,10 @@
       "favicon": "./src/assets/favicon.png"
     },
     "extra": {
-      "apiUrl": "http://192.168.100.120:3000/api/v1"
+      "apiUrl": "http://192.168.100.120:3000/api/v1",
+      "eas": {
+        "projectId": "56065670-44f1-4359-aa39-f80ef1213535"
+      }
     }
   }
 }

@@ -12,6 +12,13 @@ import { useSettingsStore } from '../store/useSettingsStore';
 import { formatCurrency, formatDate } from '../utils/format';
 import { RootStackParamList } from '../navigation/types';
 
+const SOURCE_APP_LABELS: Record<string, string> = {
+  bankily: 'transactions.appBankily',
+  masrvi: 'transactions.appMasrvi',
+  sedad: 'transactions.appSedad',
+  other: 'transactions.appOther',
+};
+
 export function TransactionDetailScreen() {
   const { colors } = useTheme();
   const { t } = useTranslation();
@@ -40,6 +47,12 @@ export function TransactionDetailScreen() {
   if (tx.category) rows.push([t('common.category'), t(`categories.${tx.category.name}`)]);
   if (tx.description) rows.push([t('common.description'), tx.description]);
   if (tx.location) rows.push([t('transactions.location'), tx.location]);
+  if (tx.counterpartyName) rows.push([t('transactions.senderName'), tx.counterpartyName]);
+  if (tx.counterpartyPhone) rows.push([t('transactions.senderPhone'), tx.counterpartyPhone]);
+  if (tx.sourceApp) {
+    const labelKey = SOURCE_APP_LABELS[tx.sourceApp];
+    rows.push([t('transactions.sourceApp'), labelKey ? t(labelKey) : tx.sourceApp]);
+  }
 
   return (
     <Screen>

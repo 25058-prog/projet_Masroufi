@@ -32,6 +32,18 @@ export class CreateTransactionDto {
   location?: string;
 
   @IsOptional()
+  @IsString()
+  counterpartyName?: string;
+
+  @IsOptional()
+  @IsString()
+  counterpartyPhone?: string;
+
+  @IsOptional()
+  @IsString()
+  sourceApp?: string;
+
+  @IsOptional()
   @IsDateString()
   occurredAt?: string;
 }

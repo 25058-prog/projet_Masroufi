@@ -1,7 +1,7 @@
-import React from 'react';
+import React, { useCallback } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
-import { useNavigation } from '@react-navigation/native';
+import { useFocusEffect, useNavigation } from '@react-navigation/native';
 import { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { Ionicons } from '@expo/vector-icons';
 import { Screen, Card, Button, TransactionItem, EmptyState } from '../components';
@@ -22,9 +22,24 @@ export function HomeScreen() {
   const user = useAuthStore((s) => s.user);
   const { language, currency } = useSettingsStore();
 
-  const { data: summary } = useStatisticsSummary();
-  const { data: recentTx } = useTransactions({ limit: 5, sortBy: 'occurredAt', sortOrder: 'desc' });
-  const { data: goals } = useSavingsGoals();
+  const { data: summary, refetch: refetchSummary } = useStatisticsSummary();
+  const { data: recentTx, refetch: refetchTransactions } = useTransactions({
+    limit: 5,
+    sortBy: 'occurredAt',
+    sortOrder: 'desc',
+  });
+  const { data: goals, refetch: refetchGoals } = useSavingsGoals();
+
+  // Tapping back into the Home tab (or returning from another screen) always
+  // pulls the latest numbers — important since the notification auto-capture
+  // task can create transactions while this screen sits mounted but unfocused.
+  useFocusEffect(
+    useCallback(() => {
+      refetchSummary();
+      refetchTransactions();
+      refetchGoals();
+    }, [refetchSummary, refetchTransactions, refetchGoals]),
+  );
 
   const isPrivate = user?.isPrivateMode;
   const balanceLabel = isPrivate ? '••••• ' + currency : formatCurrency(summary?.totalBalance ?? 0, currency, language);

@@ -58,6 +58,7 @@
     "signIn": "Sign in",
     "invalidCredentials": "Invalid email or password",
     "emailInUse": "An account with this email already exists",
+    "phoneInUse": "An account with this phone number already exists",
     "passwordTooShort": "Password must be at least 8 characters",
     "continueButton": "Continue",
     "createPasswordTitle": "Create your 4-digit password",
@@ -99,7 +100,22 @@
       "income": "Income",
       "expense": "Expense",
       "transfer": "Transfer"
-    }
+    },
+    "pasteFromMessage": "Paste from message",
+    "pastedNoAmount": "Couldn't find an amount in the pasted text, enter it manually",
+    "pastedFound": "Amount and phone number found",
+    "senderName": "Sender's name (optional)",
+    "senderPhone": "Sender's phone (optional)",
+    "sourceApp": "App (optional)",
+    "appBankily": "Bankily",
+    "appMasrvi": "Masrvi",
+    "appSedad": "Sedad",
+    "appOther": "Other",
+    "autoCapture": "Auto-capture from notifications",
+    "autoCaptureOn": "On — income will be added automatically when a Bankily/Masrvi/Sedad notification arrives",
+    "autoCaptureOff": "Off (Android only)",
+    "autoCaptureHint": "Requires granting Masroufi \"Notification access\" in Android settings. Doesn't work on iPhone.",
+    "autoCaptureNeedsBuild": "This feature needs a full app build (not Expo Go) to work."
   },
   "categories": {
     "food": "Food",

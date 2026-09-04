@@ -96,6 +96,20 @@ export class AuthService {
       },
     });
 
+    // Every account starts with one ready-to-use wallet, so a brand new user
+    // (or the notification auto-capture flow) never has nowhere to record
+    // a transaction against.
+    const defaultWalletName = { ar: 'نقداً', fr: 'Espèces', en: 'Cash' }[dto.language ?? 'ar'];
+    await this.prisma.wallet.create({
+      data: {
+        userId: user.id,
+        name: defaultWalletName,
+        type: 'cash',
+        currency: dto.currency ?? 'MRU',
+        balance: 0,
+      },
+    });
+
     const tokens = await this.issueTokenPair(user.id, user.email);
     return { user: this.toPublicUser(user), ...tokens };
   }

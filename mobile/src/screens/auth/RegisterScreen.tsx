@@ -65,8 +65,13 @@ export function RegisterScreen() {
       });
       await setSession(user, accessToken, refreshToken);
     } catch (e) {
-      const status = (e as AxiosError).response?.status;
-      setError(status === 409 ? t('auth.emailInUse') : t('common.error'));
+      const response = (e as AxiosError<{ message?: string }>).response;
+      if (response?.status === 409) {
+        const backendMessage = response.data?.message ?? '';
+        setError(backendMessage.includes('phone') ? t('auth.phoneInUse') : t('auth.emailInUse'));
+      } else {
+        setError(t('common.error'));
+      }
     } finally {
       setLoading(false);
     }

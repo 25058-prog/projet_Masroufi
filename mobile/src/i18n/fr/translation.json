@@ -58,6 +58,7 @@
     "signIn": "Se connecter",
     "invalidCredentials": "E-mail ou mot de passe invalide",
     "emailInUse": "Un compte existe déjà avec cet e-mail",
+    "phoneInUse": "Un compte existe déjà avec ce numéro de téléphone",
     "passwordTooShort": "Le mot de passe doit contenir au moins 8 caractères",
     "continueButton": "Continuer",
     "createPasswordTitle": "Créez votre mot de passe à 4 chiffres",
@@ -99,7 +100,22 @@
       "income": "Revenu",
       "expense": "Dépense",
       "transfer": "Transfert"
-    }
+    },
+    "pasteFromMessage": "Coller depuis un message",
+    "pastedNoAmount": "Aucun montant trouvé dans le texte collé, saisissez-le manuellement",
+    "pastedFound": "Montant et numéro de téléphone trouvés",
+    "senderName": "Nom de l'expéditeur (facultatif)",
+    "senderPhone": "Numéro de l'expéditeur (facultatif)",
+    "sourceApp": "Application (facultatif)",
+    "appBankily": "Bankily",
+    "appMasrvi": "Masrvi",
+    "appSedad": "Sedad",
+    "appOther": "Autre",
+    "autoCapture": "Capture automatique depuis les notifications",
+    "autoCaptureOn": "Activé — le revenu sera ajouté automatiquement à la réception d'une notification Bankily/Masrvi/Sedad",
+    "autoCaptureOff": "Désactivé (Android uniquement)",
+    "autoCaptureHint": "Nécessite d'autoriser l'accès aux notifications pour Masroufi dans les paramètres Android. Ne fonctionne pas sur iPhone.",
+    "autoCaptureNeedsBuild": "Cette fonctionnalité nécessite une version complète de l'application (pas Expo Go) pour fonctionner."
   },
   "categories": {
     "food": "Alimentation",

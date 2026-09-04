@@ -1,7 +1,7 @@
-import React, { useState } from 'react';
-import { Alert, Pressable, StyleSheet, Switch, Text } from 'react-native';
+import React, { useCallback, useState } from 'react';
+import { Alert, Platform, Pressable, StyleSheet, Switch, Text } from 'react-native';
 import { useTranslation } from 'react-i18next';
-import { useNavigation } from '@react-navigation/native';
+import { useFocusEffect, useNavigation } from '@react-navigation/native';
 import { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { Screen, Card, Button } from '../components';
 import { useTheme } from '../theme/ThemeProvider';
@@ -13,6 +13,7 @@ import { usersApi } from '../services/usersApi';
 import { authApi } from '../services/authApi';
 import { SUPPORTED_LANGUAGES, AppLanguage } from '../i18n';
 import { useToast } from '../components/Toast';
+import { readDebugLog, clearDebugLog } from '../services/notificationCapture';
 import { RootStackParamList } from '../navigation/types';
 
 const CURRENCIES: Currency[] = ['MRU', 'USD', 'EUR', 'GBP'];
@@ -34,6 +35,56 @@ export function SettingsScreen() {
 
   const hasPin = useSecurityStore((s) => s.hasPin);
   const disablePin = useSecurityStore((s) => s.disablePin);
+
+  const [notificationCaptureEnabled, setNotificationCaptureEnabled] = useState(false);
+  const [notificationCaptureAvailable, setNotificationCaptureAvailable] = useState(false);
+
+  // The native notification-listener module only exists in a custom dev/production
+  // build, not in Expo Go — there NativeModules.RNAndroidNotificationListener is
+  // undefined, so this must be checked (not just requiring the JS wrapper, which
+  // always succeeds either way).
+  const getNotificationListenerModule = (): { getPermissionStatus: () => Promise<string>; requestPermission: () => void } | null => {
+    if (Platform.OS !== 'android') return null;
+    try {
+      const mod = require('react-native-android-notification-listener');
+      const native = mod?.default ?? mod;
+      if (!native || typeof native.getPermissionStatus !== 'function') return null;
+      return native;
+    } catch {
+      return null;
+    }
+  };
+
+  useFocusEffect(
+    useCallback(() => {
+      const notificationListener = getNotificationListenerModule();
+      if (!notificationListener) {
+        setNotificationCaptureAvailable(false);
+        return;
+      }
+      setNotificationCaptureAvailable(true);
+      notificationListener.getPermissionStatus().then((status: string) => {
+        setNotificationCaptureEnabled(status === 'authorized');
+      });
+    }, []),
+  );
+
+  const handleNotificationCaptureToggle = () => {
+    const notificationListener = getNotificationListenerModule();
+    notificationListener?.requestPermission();
+  };
+
+  const handleShowDebugLog = async () => {
+    const log = await readDebugLog();
+    Alert.alert(
+      'Debug log',
+      log.length > 0 ? log.join('\n\n') : 'Empty — the headless task was never invoked since this log was last cleared.',
+      [
+        { text: 'Clear', style: 'destructive', onPress: () => clearDebugLog() },
+        { text: 'OK', style: 'cancel' },
+      ],
+    );
+  };
 
   const handlePinToggle = (value: boolean) => {
     if (value) {
@@ -171,6 +222,30 @@ export function SettingsScreen() {
         />
       ) : null}
 
+      {Platform.OS === 'android' ? (
+        <>
+          <Text style={[styles.sectionLabel, { color: colors.textSecondary }]}>{t('transactions.autoCapture')}</Text>
+          {notificationCaptureAvailable ? (
+            <>
+              <Card style={styles.switchRow}>
+                <Text style={[styles.switchLabel, { color: colors.textPrimary }]}>
+                  {notificationCaptureEnabled ? t('transactions.autoCaptureOn') : t('transactions.autoCaptureOff')}
+                </Text>
+                <Switch
+                  value={notificationCaptureEnabled}
+                  onValueChange={handleNotificationCaptureToggle}
+                  trackColor={{ true: colors.primary }}
+                />
+              </Card>
+              <Button label="Debug log" variant="secondary" onPress={handleShowDebugLog} style={styles.logoutButton} />
+              <Text style={[styles.hint, { color: colors.textSecondary }]}>{t('transactions.autoCaptureHint')}</Text>
+            </>
+          ) : (
+            <Text style={[styles.hint, { color: colors.textSecondary }]}>{t('transactions.autoCaptureNeedsBuild')}</Text>
+          )}
+        </>
+      ) : null}
+
       <Button label={t('auth.logout')} variant="secondary" onPress={handleLogout} style={styles.logoutButton} />
       <Button label={t('profile.deleteAccount')} variant="danger" onPress={handleDeleteAccount} />
     </Screen>
@@ -211,5 +286,11 @@ const styles = StyleSheet.create({
   },
   logoutButton: {
     marginBottom: spacing.sm,
+  },
+  hint: {
+    fontFamily: fontFamily.regular,
+    fontSize: fontSize.xs,
+    marginTop: -spacing.sm,
+    marginBottom: spacing.lg,
   },
 });
