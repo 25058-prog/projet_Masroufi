@@ -7,7 +7,9 @@
     "backend": "npm --prefix backend run start:dev",
     "mobile": "npm --prefix mobile run start",
     "dev": "concurrently -n backend,mobile -c green,cyan \"npm run backend\" \"npm run mobile\"",
-    "install:all": "npm --prefix backend install && npm --prefix mobile install"
+    "install:all": "npm --prefix backend install && npm --prefix mobile install",
+    "postinstall": "cd backend && npm ci --include=dev && npx prisma generate && npm run build",
+    "start": "cd backend && npx prisma migrate deploy && node dist/main"
   },
   "devDependencies": {
     "concurrently": "^9.0.1"
