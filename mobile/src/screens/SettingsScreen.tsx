@@ -13,7 +13,6 @@ import { usersApi } from '../services/usersApi';
 import { authApi } from '../services/authApi';
 import { SUPPORTED_LANGUAGES, AppLanguage } from '../i18n';
 import { useToast } from '../components/Toast';
-import { readDebugLog, clearDebugLog } from '../services/notificationCapture';
 import { RootStackParamList } from '../navigation/types';
 
 const CURRENCIES: Currency[] = ['MRU', 'USD', 'EUR', 'GBP'];
@@ -72,18 +71,6 @@ export function SettingsScreen() {
   const handleNotificationCaptureToggle = () => {
     const notificationListener = getNotificationListenerModule();
     notificationListener?.requestPermission();
-  };
-
-  const handleShowDebugLog = async () => {
-    const log = await readDebugLog();
-    Alert.alert(
-      'Debug log',
-      log.length > 0 ? log.join('\n\n') : 'Empty — the headless task was never invoked since this log was last cleared.',
-      [
-        { text: 'Clear', style: 'destructive', onPress: () => clearDebugLog() },
-        { text: 'OK', style: 'cancel' },
-      ],
-    );
   };
 
   const handlePinToggle = (value: boolean) => {
@@ -237,7 +224,6 @@ export function SettingsScreen() {
                   trackColor={{ true: colors.primary }}
                 />
               </Card>
-              <Button label="Debug log" variant="secondary" onPress={handleShowDebugLog} style={styles.logoutButton} />
               <Text style={[styles.hint, { color: colors.textSecondary }]}>{t('transactions.autoCaptureHint')}</Text>
             </>
           ) : (
